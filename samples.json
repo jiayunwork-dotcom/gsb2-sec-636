@@ -1,0 +1,5 @@
+[
+  { "id": "clay-empty", "material": "clay", "grams": 100, "pieces": 0 },
+  { "id": "glaze-empty", "material": "glaze", "grams": 30, "pieces": 0 },
+  { "id": "glaze-weight", "material": "glaze", "grams": 0, "pieces": 2 }
+]
