@@ -5,7 +5,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
+    "build": "ng build && node tools/relocate-maps.mjs",
     "watch": "ng build --watch --configuration development",
     "dev": "ng build --configuration development --output-path local",
     "sample": "node tools/sample.mjs",

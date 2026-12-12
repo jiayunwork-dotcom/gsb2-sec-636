@@ -2,5 +2,6 @@
 /.angular/
 /dist/
 /local/
+/source-maps/
 /local.json
 /live.json
